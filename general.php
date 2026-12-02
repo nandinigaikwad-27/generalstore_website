@@ -1,17 +1,6 @@
 <?php
-// Database connection parameters
-$host = 'localhost';
-$dbname = 'general_store';
-$username = 'root';  // change if needed
-$password = '';      // change if needed
-
-// Create connection
-$conn = new mysqli($host, $username, $password, $dbname);
-
-// Check connection
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
+// Database connection (settings come from config.php / environment variables)
+require __DIR__ . '/config.php';
 
 $message = '';
 
